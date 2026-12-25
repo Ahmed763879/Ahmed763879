@@ -17,8 +17,8 @@ This account is my working notebook: what I build, what I try on my own machines
 
 ## Next
 
-- A small subnet calculator, to make the networking math stick
-- A repo of notes from each lab I finish
+- Writing up my first lab notes in [security-notes](https://github.com/Ahmed763879/security-notes)
+- Adding IPv6 support to the [subnet calculator](https://github.com/Ahmed763879/subnet-calc)
 
 ## Contact
 
