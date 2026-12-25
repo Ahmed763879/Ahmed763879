@@ -22,4 +22,4 @@ This account is my working notebook: what I build, what I try on my own machines
 
 ## Contact
 
-Open to a summer internship and to learning opportunities. Reach me here on GitHub.
+I'm a first-year cybersecurity student looking for a summer internship. Reach me here on GitHub.
